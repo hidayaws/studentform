@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+
+<body style="display: flex; justify-content: center; align-items: center; height: 100vh; 
+            background-color: #bee0da;">
+
+
+    <!-- Container -->
+    <div style="box-shadow: 0px 4px 12px rgba(0,0,0,0.1); border-radius: 10px; 
+                width: 400px; background-color: #fff;">
+
+        <h2 style="text-align:center; padding: 15px; color: #0e481c;">Student Registration Form</h2>
+
+        <form style="padding: 15px 20px;">
+
+            <!-- Name -->
+            <div style="margin-bottom: 12px;">
+                <label style="color:#34495e;">Name:</label><br>
+                <input type="text" style="padding: 8px; width: 95%; border-radius:5px; 
+                border:1px solid #ccc;" required>
+            </div>
+
+            <!-- Email -->
+            <div style="margin-bottom: 12px;">
+                <label style="color:#34495e;">Email:</label><br>
+                <input type="email" style="padding: 8px; width: 95%; 
+                border-radius:5px; border:1px solid #ccc;" required>
+            </div>
+
+            <!-- Password -->
+            <div style="margin-bottom: 12px;">
+                <label style="color:#34495e;">Password:</label><br>
+                <input type="password" style="padding: 8px; width: 95%; 
+                border-radius:5px; border:1px solid #ccc;" required>
+            </div>
+
+            <!-- City -->
+            <div style="margin-bottom: 12px;">
+                <label style="color:#000000;">City:</label><br>
+                <input type="text" style="padding: 8px; width: 95%; border-radius:5px; border:1px solid #ccc;">
+            </div>
+
+            <!-- Gender -->
+            <div style="margin-bottom: 12px; color:#0f1c28;">
+                <label>Gender:</label><br>
+                <input type="radio" name="gender"> Male<br>
+                <input type="radio" name="gender"> Female<br>
+                <input type="radio" name="gender"> Other
+            </div>
+
+            <!-- Hobbies -->
+            <div style="margin-bottom: 12px; color:#000000;">
+                <label>Hobbies:</label><br>
+                <input type="checkbox"> Reading<br>
+                <input type="checkbox"> Sports<br>
+                <input type="checkbox"> Music<br>
+                <input type="checkbox"> Travel
+            </div>
+
+            <!-- Submit -->
+            <div>
+                <input type="submit" value="Register" 
+                style="padding: 10px; width: 100%; background-color:#12531e; color:white; 
+                border:none; border-radius:5px; cursor:pointer;">
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
